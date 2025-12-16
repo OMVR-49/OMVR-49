@@ -18,7 +18,7 @@ I'm a Student at [1337_futureisloading](https://1337.ma/fr/) 5th Promo (2022)
 
 #
 
-- 📧 ojebbari@student.1337.ma
+- 📧 omar.jebbari.dev@gmail.com
 - 💼 [LinkedIn](https://www.linkedin.com/in/omar-jebbari/)
 
 ## Skills
