@@ -18,11 +18,11 @@ I build operational dashboards, admin panels, cross-platform mobile applications
 
 ### 💼 Experience & Featured Work
 
-- **Full-Stack Developer @ yourAWS** *(Nov 2025 – Feb 2026)*
+- **Full-Stack Developer @ yourAWS** *(Nov 2025 – Mar 2026)*
   - **CAF 2025 Security & Volunteer Management Dashboard:** Designed and built the central admin dashboard managing security agents and event volunteers, supporting zone access validation, shift monitoring, and structured attendance data exports (`React`, `TypeScript`, `Node.js`, `NestJS`, `PostgreSQL`, `Docker`, `Nginx`).
   - **[Next Level Community](https://www.next-level-community.com/):** Built and shipped the web platform for a freelance mentorship and coaching community featuring a 48-course roadmap, podcast showcase, and applicant intake workflows (`React`, `TypeScript`).
 
-- **Full-Stack & Mobile Developer @ Comarke** *(Jul 2026 – Nov 2026)*
+- **Full-Stack & Mobile Developer @ Comarke** *(Jun 2026 – Nov 2026)*
   - **Multi-Subsidiary Financial Management App:** Designed and engineered a cross-platform mobile application serving a holding company and three subsidiaries (food delivery, cleaning services, and parcel delivery) with multi-tenant PostgreSQL Row Level Security (RLS) and automated APK CI/CD (`Flutter`, `Dart`, `Riverpod`, `Supabase`, `PostgreSQL`, `TypeScript Edge Functions`).
 
 ---
