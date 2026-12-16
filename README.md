@@ -8,9 +8,8 @@ I build operational dashboards, admin panels, cross-platform mobile applications
 - 💼 **LinkedIn:** [linkedin.com/in/omar-jebbari](https://www.linkedin.com/in/omar-jebbari/)
 - 📍 **Location:** Berkane / Khouribga, Morocco
 
-<p align="left">
-  <a href="https://github.com/oakoudad/badge42"><img src="https://badge.mediaplus.ma/binary/ojebbari" alt="ojebbari's 42 stats" /></a>
-</p>
+<a href="https://github.com/oakoudad/badge42"><img src="https://badge.mediaplus.ma/binary/ojebbari" alt="ojebbari's 42 stats" /></a>
+
 
 ---
 
