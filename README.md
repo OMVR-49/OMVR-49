@@ -71,6 +71,8 @@ I build operational dashboards, admin panels, cross-platform mobile applications
 - [Cub3d_42](https://github.com/OMVR-49/Cub3dD) — `105/100`
 - [CPPModules_42](https://github.com/OMVR-49/CPPModules_42) — `100/100`
 - [ft_irc](https://github.com/Yeto2/ft_irc/tree/ojebbari) — `125/100`
+- [Inception_42](https://github.com/OMVR-49/Inception) — `100/100`
+- [ft_Transcendence](https://github.com/anaschaouki/Retro-Pong/tree/L'Berkani) — `125/100`
 
 </details>
 
